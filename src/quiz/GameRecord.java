@@ -1,7 +1,6 @@
 package quiz;
 
 import java.time.LocalDateTime;
-import java.time.format.DateTimeFormatter;
 
 public class GameRecord {
     private String nombreUsuario;
@@ -15,10 +14,6 @@ public class GameRecord {
         this.fechaFinalizacion = fechaFinalizacion;
         this.aciertos = aciertos;
         this.errores = errores;
-    }
-
-    public GameRecord(String nombreUsuario) {
-        this.nombreUsuario = nombreUsuario;
     }
 
     //getters
@@ -37,15 +32,5 @@ public class GameRecord {
 
     public int getErrores() {
         return errores;
-    }
-
-    public void mostrarRegistro(){
-        DateTimeFormatter formato = DateTimeFormatter.ofPattern("dd/MM/yyyy");
-
-        System.out.println("----RESULTADOS DEL QUIZ----");
-        System.out.println("Usuario: " + nombreUsuario);
-        System.out.println("Fecha y hora: " + fechaFinalizacion.format(formato));
-        System.out.println("Aciertos: " + aciertos);
-        System.out.println("Errores: " + errores);
     }
 }
